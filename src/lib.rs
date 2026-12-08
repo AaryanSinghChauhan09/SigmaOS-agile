@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! SigmaOS-agile: Agile methodology model.
 //!
 //! Real implementation: sprints, stories, validation.

@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! sigmaos-agile — CLI over the Agile entity store.
 //!
 //! Commands per entity (sprint (Sprint), story (Story)):
