@@ -1,6 +1,6 @@
 ---
 name: sigmaos-agile-maintenance
-description: Maintain SigmaOS-agile (system): Agile methodology model.
+description: "Maintain SigmaOS-agile (system): Agile methodology model."
 ---
 
 # SigmaOS-agile Maintenance & Parity Skill
