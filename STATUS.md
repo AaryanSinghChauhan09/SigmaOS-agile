@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** GitHub description is a placeholder; component scope remains unclassified.
+- **Description:** Agile methodology model.
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-agile` · Version `0.1.0` · Kind `meta_concept` · Category `Documentation`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No

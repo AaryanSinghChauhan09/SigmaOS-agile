@@ -1,6 +1,6 @@
 # SigmaOS-agile
 
-GitHub description is a placeholder; component scope remains unclassified.
+Agile methodology model.
 
 ## Overview
 
