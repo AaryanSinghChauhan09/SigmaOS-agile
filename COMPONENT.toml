@@ -7,7 +7,7 @@ description = "Agile methodology model."
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-agile"]
 depends_on = []
 
 [maturity]
