@@ -4,7 +4,7 @@ Agile methodology model
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-agile`
 - **Maturity:** Implemented
 - **Language:** rust
 
